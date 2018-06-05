@@ -1,5 +1,5 @@
 ## My Scripts Wiki
 * [Welcome!](Home)
 
-**[Custom Linux Commands]()**
+**[Custom Linux Commands](TOC_CustomLinuxScripts)**
 * [OpenVPN (dis)connector]()
