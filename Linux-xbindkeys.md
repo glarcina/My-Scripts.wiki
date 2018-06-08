@@ -2,6 +2,8 @@
 
 ## Installation
 
+`sudo apt-get install xbindkeys xautomation x11-utils`
+
 ## Configuration & Setup
 
 ### Identify the mouse's button numbers 
