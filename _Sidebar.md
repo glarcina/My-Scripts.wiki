@@ -1,8 +1,8 @@
 ## My Scripts Wiki
 * [Welcome!](Home)
 
-**[Custom Linux Commands](TOC_CustomLinuxScripts)**
+**Custom Linux Commands**
 * [OpenVPN (dis)connector](Linux-OpenVPN)
 
-**[Custom Linux Configurations](TOC_CustomLinuxScripts)**
+**Custom Linux Configurations**
 * [Remap mouse buttons](Linux-xbindkeys)
