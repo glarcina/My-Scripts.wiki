@@ -1,6 +1,6 @@
 # Welcome to the My-Scripts wiki!
 
-The aim of this repo is to provide a list of scripts for repetitive tasks
+The aim of this repo is to provide a list of Linux scripts and configurations to make life better
 
 Wiki Sections include:
 - [Custom Linux Commands](https://github.com/glarcina/My-Scripts/wiki/TOC#list-of-scripts-for-linux)
