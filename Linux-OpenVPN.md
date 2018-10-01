@@ -1,10 +1,10 @@
 # Overview
-This script helps reduce the number of keystrokes and improving the command to connect to an OpenVPN server to something a bit more intuitive
+This script helps reduce the number of keystrokes and improving the command to connect to an OpenVPN host network to something a bit more intuitive.
 
-**Before**:
+**Command without script**:
 `openvpn --config /etc/openvpn/vpnloc/yourCert.ovpn`
 
-**After**:
+**Command with script**:
 `adaptvpn connect`
 
 # Setup
