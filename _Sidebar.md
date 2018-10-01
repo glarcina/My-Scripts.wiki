@@ -1,7 +1,7 @@
 ## My Scripts Wiki
 * [Welcome!](Home)
 
-**Custom Linux Commands**
+**Custom Linux Commands/Scripts**
 * [OpenVPN (dis)connector](Linux-OpenVPN)
 
 **Custom Linux Configurations**
